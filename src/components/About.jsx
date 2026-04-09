@@ -9,7 +9,7 @@ export default function About() {
           <div style={{ width: '80px', height: '5px', background: 'var(--accent-blue)', borderRadius: '10px' }}></div>
         </div>
         
-        <div className="glass-panel animate-fade-in stagger-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '3rem', maxWidth: '1000px' }}>
+        <div className="glass-panel animate-fade-in stagger-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2.5rem', maxWidth: '1000px' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
             <p style={{ fontSize: '1.15rem', color: 'var(--text-muted)', lineHeight: '1.8' }}>
               ¡Hola! Soy Tiago A. Bernardis, desarrollador con base en Argentina. Me especializo en la creación de soluciones digitales sólidas, trabajando tanto en frontend como en backend, con foco en productos eficientes, escalables y bien diseñados.

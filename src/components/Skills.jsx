@@ -15,9 +15,9 @@ export default function Skills() {
           <div style={{ width: '80px', height: '5px', background: 'var(--accent-blue)', borderRadius: '10px' }}></div>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(300px, 100%), 1fr))', gap: '2rem' }}>
           {skillsData.map((skillGroup, index) => (
-            <div key={skillGroup.category} className="glass-panel animate-fade-in" style={{ animationDelay: `${0.1 * index}s`, display: 'flex', flexDirection: 'column', gap: '1.5rem', padding: '2rem' }}>
+            <div key={skillGroup.category} className="glass-panel animate-fade-in" style={{ animationDelay: `${0.1 * index}s`, display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
               <h3 style={{ fontSize: '1.2rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--text-main)', paddingBottom: '0.8rem', borderBottom: '1px solid var(--border-color)' }}>
                 {skillGroup.category}
               </h3>

@@ -18,7 +18,7 @@ export default function Contact() {
           <div style={{ width: '80px', height: '5px', background: 'var(--accent-secondary)', borderRadius: '10px', margin: '0 auto' }}></div>
         </div>
 
-        <div className="glass-panel animate-fade-in" style={{ maxWidth: '700px', margin: '0 auto', textAlign: 'center', padding: '4rem 2rem' }}>
+        <div className="glass-panel animate-fade-in" style={{ maxWidth: '700px', margin: '0 auto', textAlign: 'center' }}>
           <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', marginBottom: '3rem', lineHeight: '1.7' }}>
             Estoy siempre abierto a charlar sobre nuevos proyectos, oportunidades o simplemente intercambiar ideas. ¡No dudes en escribirme!
           </p>

@@ -30,7 +30,7 @@ export default function Projects() {
           <div style={{ width: '80px', height: '5px', background: 'var(--accent-secondary)', borderRadius: '10px' }}></div>
         </div>
         
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '2.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2rem' }}>
           {projectsData.map((project, index) => (
             <div key={project.id} className={`glass-panel animate-fade-in`} style={{ animationDelay: `${0.15 * (index + 1)}s`, display: 'flex', flexDirection: 'column' }}>
               <h3 style={{ fontSize: '1.6rem', marginBottom: '1.2rem', color: 'var(--text-main)', letterSpacing: '-0.02em', lineHeight: '1.3' }}>{project.title}</h3>
