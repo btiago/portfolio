@@ -12,19 +12,19 @@ export default function Contact() {
     <section className="section" id="contact" style={{ borderBottom: 'none', paddingBottom: '12rem' }}>
       <div className="container">
         <div style={{ marginBottom: '5rem', textAlign: 'center' }}>
-          <h2 style={{ fontSize: 'clamp(2.8rem, 6vw, 4rem)', marginBottom: '1.5rem' }}>
-            Ponete en <span className="gradient-text">Contacto</span>
+          <h2 style={{ fontSize: 'clamp(2.4rem, 5vw, 3.2rem)', marginBottom: '1.2rem' }}>
+            Ponete en contacto
           </h2>
-          <div style={{ width: '60px', height: '2px', background: 'var(--accent-gold)', margin: '0 auto' }}></div>
+          <div style={{ width: '40px', height: '1px', background: 'var(--border-color)', margin: '0 auto' }}></div>
         </div>
 
-        <div className="glass-panel animate-fade-in" style={{ maxWidth: '700px', margin: '0 auto', textAlign: 'center' }}>
-          <p style={{ fontSize: '1.2rem', color: 'var(--text-muted)', marginBottom: '3rem', lineHeight: '1.7' }}>
+        <div className="glass-panel animate-fade-in" style={{ maxWidth: '600px', margin: '0 auto', textAlign: 'center' }}>
+          <p style={{ fontSize: '1.1rem', color: 'var(--text-muted)', marginBottom: '3rem', lineHeight: '1.7' }}>
             Estoy siempre abierto a charlar sobre nuevos proyectos, oportunidades o simplemente intercambiar ideas. ¡No dudes en escribirme!
           </p>
 
-          <a href="https://wa.me/5493413982026" target="_blank" rel="noreferrer" className="btn btn-primary" style={{ padding: '1.2rem 2.5rem', fontSize: '1.1rem', borderRadius: '14px' }}>
-            <MessageCircle size={22} style={{ marginRight: '10px' }} /> Contactame por WhatsApp
+          <a href="https://wa.me/5493413982026" target="_blank" rel="noreferrer" className="btn btn-primary" style={{ padding: '1.2rem 2.5rem', fontSize: '1rem' }}>
+            <MessageCircle size={20} style={{ marginRight: '10px' }} /> WhatsApp
           </a>
 
           <div style={{ display: 'flex', justifyContent: 'center', gap: '2rem', marginTop: '4rem', paddingTop: '3rem', borderTop: '1px solid var(--border-color)' }}>
@@ -32,24 +32,22 @@ export default function Contact() {
                style={{ 
                  color: 'var(--text-muted)', 
                  transition: 'all 0.4s ease',
-                 background: 'rgba(255, 255, 255, 0.05)',
-                 padding: '1rem',
+                 background: 'transparent',
+                 padding: '0.8rem',
                  borderRadius: '50%',
-                 border: '1px solid transparent'
+                 border: '1px solid var(--border-color)'
                }}
                onMouseOver={e => {
-                  e.currentTarget.style.color = 'var(--accent-gold)';
-                  e.currentTarget.style.background = 'var(--accent-gold-muted)';
-                  e.currentTarget.style.borderColor = 'rgba(197, 160, 47, 0.2)';
-                  e.currentTarget.style.transform = 'translateY(-5px)';
+                  e.currentTarget.style.color = '#ffffff';
+                  e.currentTarget.style.borderColor = '#ffffff';
+                  e.currentTarget.style.transform = 'translateY(-2px)';
                }}
                onMouseOut={e => {
                   e.currentTarget.style.color = 'var(--text-muted)';
-                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)';
-                  e.currentTarget.style.borderColor = 'transparent';
+                  e.currentTarget.style.borderColor = 'var(--border-color)';
                   e.currentTarget.style.transform = 'translateY(0)';
                }}>
-              <GithubIcon size={28} />
+              <GithubIcon size={24} />
             </a>
           </div>
         </div>
