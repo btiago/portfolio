@@ -8,8 +8,6 @@ import Contact from './components/Contact'
 function App() {
   return (
     <div className="App">
-      <div className="bg-blob blob-1"></div>
-      <div className="bg-blob blob-2"></div>
       
       <nav className="navbar">
         <div className="container">

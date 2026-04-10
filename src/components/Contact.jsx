@@ -11,11 +11,11 @@ export default function Contact() {
   return (
     <section className="section" id="contact" style={{ borderBottom: 'none', paddingBottom: '12rem' }}>
       <div className="container">
-        <div style={{ marginBottom: '4rem', textAlign: 'center' }}>
-          <h2 style={{ fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', marginBottom: '1.5rem', letterSpacing: '-0.04em' }}>
+        <div style={{ marginBottom: '5rem', textAlign: 'center' }}>
+          <h2 style={{ fontSize: 'clamp(2.8rem, 6vw, 4rem)', marginBottom: '1.5rem' }}>
             Ponete en <span className="gradient-text">Contacto</span>
           </h2>
-          <div style={{ width: '80px', height: '5px', background: 'var(--accent-secondary)', borderRadius: '10px', margin: '0 auto' }}></div>
+          <div style={{ width: '60px', height: '2px', background: 'var(--accent-gold)', margin: '0 auto' }}></div>
         </div>
 
         <div className="glass-panel animate-fade-in" style={{ maxWidth: '700px', margin: '0 auto', textAlign: 'center' }}>
@@ -38,9 +38,9 @@ export default function Contact() {
                  border: '1px solid transparent'
                }}
                onMouseOver={e => {
-                  e.currentTarget.style.color = 'var(--accent-blue)';
-                  e.currentTarget.style.background = 'rgba(99, 102, 241, 0.1)';
-                  e.currentTarget.style.borderColor = 'rgba(99, 102, 241, 0.2)';
+                  e.currentTarget.style.color = 'var(--accent-gold)';
+                  e.currentTarget.style.background = 'var(--accent-gold-muted)';
+                  e.currentTarget.style.borderColor = 'rgba(197, 160, 47, 0.2)';
                   e.currentTarget.style.transform = 'translateY(-5px)';
                }}
                onMouseOut={e => {

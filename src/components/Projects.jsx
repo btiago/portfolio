@@ -23,11 +23,11 @@ export default function Projects() {
   return (
     <section className="section" id="projects">
       <div className="container">
-        <div style={{ marginBottom: '4rem', textAlign: 'left' }}>
-          <h2 style={{ fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', marginBottom: '1.5rem', letterSpacing: '-0.04em' }}>
+        <div style={{ marginBottom: '5rem', textAlign: 'left' }}>
+          <h2 style={{ fontSize: 'clamp(2.8rem, 6vw, 4rem)', marginBottom: '1.5rem' }}>
             Proyectos <span className="gradient-text">Destacados</span>
           </h2>
-          <div style={{ width: '80px', height: '5px', background: 'var(--accent-secondary)', borderRadius: '10px' }}></div>
+          <div style={{ width: '60px', height: '2px', background: 'var(--accent-gold)' }}></div>
         </div>
         
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2rem' }}>
@@ -40,7 +40,17 @@ export default function Projects() {
               
               <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', marginBottom: '1.5rem' }}>
                 {project.tags.map(tag => (
-                  <span key={tag} style={{ fontSize: '0.8rem', fontWeight: '600', padding: '0.4rem 1rem', background: 'rgba(99, 102, 241, 0.1)', border: '1px solid rgba(99, 102, 241, 0.2)', borderRadius: '8px', color: 'var(--accent-blue)' }}>
+                  <span key={tag} style={{ 
+                    fontSize: '0.75rem', 
+                    fontWeight: '700', 
+                    padding: '0.5rem 1rem', 
+                    background: 'var(--accent-gold-muted)', 
+                    border: '1px solid rgba(197, 160, 47, 0.2)', 
+                    borderRadius: '4px', 
+                    color: 'var(--accent-gold)',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.05em'
+                  }}>
                     {tag}
                   </span>
                 ))}

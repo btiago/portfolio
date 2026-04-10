@@ -8,11 +8,11 @@ export default function Skills() {
   return (
     <section className="section" id="skills">
       <div className="container">
-        <div style={{ marginBottom: '4rem', textAlign: 'left' }}>
-          <h2 style={{ fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', marginBottom: '1.5rem', letterSpacing: '-0.04em' }}>
+        <div style={{ marginBottom: '5rem', textAlign: 'left' }}>
+          <h2 style={{ fontSize: 'clamp(2.8rem, 6vw, 4rem)', marginBottom: '1.5rem' }}>
             Habilidades <span className="gradient-text">Técnicas</span>
           </h2>
-          <div style={{ width: '80px', height: '5px', background: 'var(--accent-blue)', borderRadius: '10px' }}></div>
+          <div style={{ width: '60px', height: '2px', background: 'var(--accent-gold)' }}></div>
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(300px, 100%), 1fr))', gap: '2rem' }}>
@@ -34,10 +34,10 @@ export default function Skills() {
                     border: '1px solid transparent'
                   }}
                   onMouseOver={e => {
-                    e.currentTarget.style.background = 'rgba(99, 102, 241, 0.1)';
-                    e.currentTarget.style.transform = 'scale(1.05)';
-                    e.currentTarget.style.borderColor = 'rgba(99, 102, 241, 0.3)';
-                    e.currentTarget.style.color = 'var(--accent-blue)';
+                    e.currentTarget.style.background = 'var(--accent-gold-muted)';
+                    e.currentTarget.style.transform = 'translateY(-3px)';
+                    e.currentTarget.style.borderColor = 'rgba(197, 160, 47, 0.3)';
+                    e.currentTarget.style.color = 'var(--accent-gold)';
                   }}
                   onMouseOut={e => {
                     e.currentTarget.style.background = 'rgba(255, 255, 255, 0.04)';

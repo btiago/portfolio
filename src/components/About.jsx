@@ -2,11 +2,11 @@ export default function About() {
   return (
     <section className="section" id="about">
       <div className="container">
-        <div style={{ marginBottom: '4rem', textAlign: 'left' }}>
-          <h2 style={{ fontSize: 'clamp(2.5rem, 5vw, 3.5rem)', marginBottom: '1.5rem', letterSpacing: '-0.04em' }}>
+        <div style={{ marginBottom: '5rem', textAlign: 'left' }}>
+          <h2 style={{ fontSize: 'clamp(2.8rem, 6vw, 4rem)', marginBottom: '1.5rem' }}>
             Un poco sobre <span className="gradient-text">mí</span>
           </h2>
-          <div style={{ width: '80px', height: '5px', background: 'var(--accent-blue)', borderRadius: '10px' }}></div>
+          <div style={{ width: '60px', height: '2px', background: 'var(--accent-gold)' }}></div>
         </div>
         
         <div className="glass-panel animate-fade-in stagger-1" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2.5rem', maxWidth: '1000px' }}>
